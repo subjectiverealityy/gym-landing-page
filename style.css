@@ -1,0 +1,495 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anek+Tamil:wght@100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: "Instrument Sans", sans-serif;
+  font-size: 10px;
+}
+
+button {
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+}
+
+a.button-style {
+  width: fit-content;
+  background-color: transparent;
+  color: var(--project-black);
+  text-decoration: none;
+  padding: 12px 17px;
+  border-radius: 7.25px;
+  font-family: "Geist Mono", monospace;
+  font-size: 1.5rem;
+  line-height: 1.1;
+  letter-spacing: -1%;
+}
+a.button-style:hover {
+  background-color: var(--project-black);
+  color: var(--project-white);
+}
+
+:root {
+  --accent-color-main: #808CFD;
+  --accent-color-secondary: #E9ECFF;
+  --project-white: #FFFFFF;
+  --project-black: #000000;
+  --container-main: 20px;
+  --border-bottom-main: 1px solid var(--project-black);
+  --border-side-main: 1px solid var(--project-black);
+}
+
+header {
+  background-color: var(--accent-color-secondary);
+  height: 72px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding: var(--container-main);
+  border-bottom: var(--border-bottom-main);
+}
+header .header-content {
+  height: 32px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header .logo-section {
+  font-family: "Instrument Sans", sans-serif;
+  font-weight: bold;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.header-content .logo-image {
+  height: 25.78px;
+}
+header button {
+  background: none;
+  border: none;
+}
+header #menu-icon {
+  height: 100%;
+  display: flex;  align-items: center;
+}
+header nav {
+  width: 100%;
+  position: absolute;
+  top: calc(100% + 1px);
+  left: 0;
+  background-color: var(--project-white);
+}
+header li {
+  width: 100%;
+  display: block;
+  padding: var(--container-main);
+  list-style: none;
+  border-bottom: var(--border-bottom-main);
+  font-family: "Geist Mono", monospace;
+}
+header li a.button-style {
+  font-size: 3rem;
+}
+header li.reserve {
+  background-color: var(--accent-color-main);
+}
+header li.reserve a.button-style {
+  color: var(--project-white);
+}
+header a {
+  text-decoration: none;
+  color: inherit;
+}
+a.button-style:hover {
+  background-color: transparent;
+  color: var(--project-black);
+}
+.js-colours-toggle-menu {
+  background-color: var(--project-white);
+}
+.js-hidden-toggle-menu {
+  display: none;
+}
+@media (min-width: 800px) {
+  .header-content {
+    justify-content: space-between;
+  }
+  header #menu-icon {
+    display: none;
+  }
+  header nav#menu {
+    display: block;
+    position: static; 
+  }
+  header nav {
+    width: fit-content;
+  }
+  header nav ul {
+    display: flex;
+    gap: 60px;
+  }
+  header li {
+    line-height: 1.1;
+    letter-spacing: -1%;
+    border: none;
+    width: fit-content;   
+  }
+  header li a.button-style {
+  font-size: 1.5rem;
+  }
+  header nav, header li.reserve {
+    background-color: transparent;
+  }
+  header li.reserve {
+    color: var(--project-black);
+  }
+  header li.reserve a {
+    background-color: var(--accent-color-main)
+  }
+  a.button-style:hover {
+  background-color: black;
+  color: var(--project-white);
+}
+}
+
+.header-card {
+  padding: var(--container-main);
+  border-bottom: var(--border-bottom-main);
+}
+.header-card h1 {
+  font-family: "Anek Tamil", sans-serif;
+  font-size: 37px;
+  font-weight: extra-bold;
+  line-height: 0.8;
+  letter-spacing: -5%;
+}
+.accent-color-text {
+  color: var(--accent-color-main);
+}
+@media (min-width: 800px) {
+  .header-card h1 {
+    font-size: 71px;
+    line-height: 1.1;
+  }
+}
+@media (min-width: 1280px) {
+  .header-card h1 {
+    line-height: 1.16;
+  }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: var(--container-main);
+  background-color: var(--accent-color-secondary);
+}
+.card h2 {
+  font-family: "Anek Tamil", sans-serif;
+  font-weight: bold;
+  font-size: 2.8rem;
+  line-height: 0.91;
+  letter-spacing: -3%;
+  color: var(--project-black);
+}
+.card h3 {
+  font-family: "Anek Tamil", sans-serif;
+  font-weight: bold;
+  font-size: 2.5rem;
+  line-height: 0.91;
+  letter-spacing: -3%;
+  color: var(--project-black);
+}
+.card p {
+  font-family: "Geist", sans-serif;
+  font-size: 1.5rem;
+  line-height: 1.31;
+  letter-spacing: 1%;
+  color: var(--project-black);
+}
+@media (min-width: 800px) {
+  .card h2 {
+    font-size: 3.6rem;
+  }
+}
+@media (min-width: 1280px) {
+  .card h2 {
+    font-size: 4.5rem; 
+  }
+  .card p {
+    font-size: 1.7rem;
+  }
+}
+
+
+
+.intro {
+  display: grid;
+  grid-template-areas: 
+    "image1"
+    "committed"
+    "image2"
+    "guided"
+    "dynamic";
+  grid-template-columns: 1fr;
+}
+
+.intro .image1 { grid-area: image1; }
+.intro .committed { grid-area: committed; }
+.intro .guided { grid-area: guided; } 
+.intro .dynamic {
+  grid-area: dynamic;
+}
+.intro .image2 { grid-area: image2; }
+
+.intro img {
+  width: 100%;
+  display: block;
+}
+.committed .content {
+  padding-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.guided {
+  border-bottom: var(--border-bottom-main);
+}
+.dynamic {
+  border-bottom: var(--border-bottom-main);
+}
+@media (min-width: 800px) {
+  .intro {
+    grid-template-areas: 
+      "image1 image1 committed"
+      "guided dynamic image2";
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .committed .content {
+    padding-bottom: 0;
+  }
+  .guided {
+    border-right: var(--border-side-main);
+  }
+  .guided, .dynamic {
+    gap: 48px;
+  }
+}
+@media (min-width: 1280px) {
+  .intro .card {
+    padding-bottom: 66px;
+  }
+  .guided, .dynamic {
+    gap: 220px;
+  }
+}
+
+.discover {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+.discover .content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.discover .card {
+  border-bottom: var(--border-bottom-main);
+}
+.discover img {
+  max-width: 100%;
+}
+.view-classes {
+  display: flex;
+  align-items: center;
+  padding: 30px 20px;
+  background-color: var(--accent-color-secondary);
+}
+@media (min-width: 800px) {
+  .discover .content {
+    grid-area: content;
+    max-width: 426px;
+    height: 100%;
+  }
+  .discover .view-classes {
+    flex: 1;
+  }
+  .discover .image {
+    grid-area: image;
+    height: 100%;
+  }
+  .discover .image img {
+    height: 100%;
+    object-fit: cover;
+  }
+  .discover {
+    grid-template-columns: auto auto;
+    grid-template-areas: "content image";
+  }
+}
+
+/* .discover {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+.discover .card {
+  border-bottom: var(--border-bottom-main);
+}
+.discover img {
+  max-width: 100%;
+}
+.view-classes {
+  padding: 30px 20px;
+  background-color: var(--accent-color-secondary);
+}
+@media (min-width: 800px) {
+  .discover .content {
+    grid-area: content;
+    height: stretch;
+  }
+  .discover .view-classes {
+    flex: 1;
+  }
+  .discover .image {
+    grid-area: image;
+    height: 100%;
+  }
+  .discover .image img {
+    height: 100%;
+    object-fit: cover;
+  }
+  .discover {
+    grid-template-columns: 426px auto;
+    grid-template-areas: "content image";
+  }
+} */
+
+.join {
+  padding: 120px 20px;
+  background-color: var(--accent-color-main);
+  border-bottom: var(--border-bottom-main);
+}
+.join .content {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+.join p {
+  font-family: "Geist Mono", monospace;
+  font-size: 1.7rem;
+  line-height: 1.31;
+  letter-spacing: 1%;
+  color: var(--project-black);
+}
+.join h3 {
+  font-family: "Anek Tamil", sans-serif;
+  font-weight: bold;
+  font-size: 4.4rem;
+  letter-spacing: -5%;
+  color: var(--project-black);
+}
+.join a {
+  background-color: var(--accent-color-secondary);
+}
+@media (min-width: 800px) {
+  .join {
+    padding: 102px 70px;
+  }
+  .join h3 {
+    font-size: 5.7rem;
+  }
+}
+
+footer {
+  background-color: var(--accent-color-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding: 27px 20px 50px;
+}
+footer .logo-section {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+footer .logo-image {
+  width: 150px;
+}
+footer .logo-text {
+  font-family: "Instrument Sans", sans-serif;
+  font-weight: bold;
+  font-size: clamp(3.2rem, 10vw, 52.43px);
+  line-height: 1.1;
+  letter-spacing: -5%;
+}
+footer .info-section {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+footer .info-section .group {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+footer .info-section .heading {
+  font-family: "Anek Tamil", sans-serif;
+  font-weight: bold;
+  font-size: 2.2rem;
+  line-height: 1.31;
+  letter-spacing: -3%;
+  color: var(--project-black);
+}
+footer .info-section p {
+  font-family: "Geist", sans-serif;
+  font-weight: bold;
+  font-size: 1.4rem;
+  line-height: 1.31;
+  letter-spacing: 1%;
+  color: var(--project-black);
+}
+footer .info-section .group.opening-hours p {
+  min-width: 200px;
+  max-width: 270px;
+  display: flex;
+  justify-content: space-between;
+}
+
+footer .info-section a {
+  color: inherit;
+}
+@media (min-width: 800px) {
+  footer {
+    gap: 169px;
+  }
+  footer .logo-section {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  footer .logo-image {
+    width: 229.31px;
+  }
+  footer .info-section {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  footer .info-section .group.opening-hours p {
+    width: 270px;
+  }
+}
